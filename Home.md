@@ -3,8 +3,8 @@
 ***
 #### Happy Halloween Sticker
 * AppStore : https://itunes.apple.com/us/app/happy-fall-stickers/id1169578394?l=ko&ls=1&mt=8
-![Happy Fall](https://github.com/juhyun-myoung/sticker/blob/master/images/happy%20fall.png)
 
+![Happy Fall](https://github.com/juhyun-myoung/sticker/blob/master/images/happy%20fall.png)
 
 ***
 #### Happy Halloween Sticker
